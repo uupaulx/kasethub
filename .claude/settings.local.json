@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx playwright install:*)",
+      "Bash(npx playwright test:*)",
+      "Bash(curl:*)",
+      "mcp__ide__getDiagnostics",
+      "Bash(npx tsc:*)",
+      "WebFetch(domain:docs.google.com)",
+      "Bash(cat:*)",
+      "WebFetch(domain:doc-0s-8g-sheets.googleusercontent.com)",
+      "Skill(design-mastery)",
+      "Skill(design-excellence)",
+      "WebFetch(domain:www.icpladda.com)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(npm run build:*)",
+      "Bash(vercel:*)",
+      "Bash(npx vercel:*)",
+      "WebFetch(domain:kasethub.vercel.app)",
+      "WebFetch(domain:icons8.com)",
+      "WebSearch",
+      "WebFetch(domain:img.icons8.com)",
+      "Bash(git init:*)"
+    ]
+  }
+}

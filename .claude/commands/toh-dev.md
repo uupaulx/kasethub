@@ -1,0 +1,114 @@
+---
+command: /toh:dev
+aliases: ["/toh:d"]
+description: >
+  Add logic, state management, TypeScript types, form validation,
+  and CRUD operations to existing UI.
+trigger: /toh:dev or /toh:d followed by description
+---
+
+# /toh:dev - Add Logic & State
+
+## Signature Command ⚙️
+
+```
+/toh:dev [description]
+/toh:d [description]
+```
+
+## What Happens
+
+```
+0. 🚨 READ MEMORY (MANDATORY!)
+   ├── .toh/memory/active.md
+   ├── .toh/memory/summary.md
+   └── .toh/memory/decisions.md
+   (If doesn't exist → Create new)
+
+1. READ Skills
+   └── ~/.claude/skills/dev-engineer/SKILL.md
+
+2. ANALYZE Request
+   ├── Need types? → Create in types/
+   ├── Need state? → Create Zustand store in stores/
+   ├── Need forms? → Add React Hook Form + Zod
+   └── Need CRUD? → Create in lib/api/
+
+3. IMPLEMENT
+   ├── TypeScript types (strict, no any)
+   ├── Zustand store with actions
+   ├── Zod validation schemas
+   ├── Mock CRUD operations
+   └── Custom hooks if needed
+
+4. CONNECT to UI
+   └── Wire up components to stores/forms
+
+5. 🚨 SAVE MEMORY (MANDATORY!)
+   ├── Update active.md
+   ├── Add to decisions.md (if technical decisions made)
+   └── Update summary.md (if feature complete)
+```
+
+## Example Prompts
+
+```bash
+# Add state management
+/toh:dev add state for cart management
+
+# Add form logic
+/toh:d form validation for product form
+
+# Add CRUD
+/toh:dev CRUD operations for orders
+
+# Add specific function
+/toh:d function to calculate total with discount
+
+# Add custom hook
+/toh:dev hook for debounced search
+```
+
+## Output Format
+
+```markdown
+## ✅ Logic ready!
+
+### Created:
+- `types/cart.ts` - TypeScript types
+- `stores/cart-store.ts` - Zustand store
+- `lib/validations/cart.ts` - Zod schemas
+
+### Connected to UI:
+- `components/features/cart-drawer.tsx` - Now using store
+
+### Test:
+- Can add products to cart
+- Can update quantities
+- Can remove products
+
+### Memory:
+✅ Memory saved
+
+### Next:
+- `/toh:connect` to connect real database
+```
+
+## Standard Stack
+
+| Need | Solution |
+|------|----------|
+| State | Zustand |
+| Forms | React Hook Form |
+| Validation | Zod |
+| Types | TypeScript (strict) |
+| API | Mock functions (ready for Supabase) |
+
+## Rules
+
+1. **ALWAYS** create TypeScript types first
+2. **ALWAYS** use Zustand for state (not Redux, not Context)
+3. **ALWAYS** validate with Zod
+4. **ALWAYS** mock API calls (with realistic delay)
+5. **NEVER** use `any` type
+6. **NEVER** ask "which state management should I use?"
