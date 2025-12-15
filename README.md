@@ -1,73 +1,87 @@
-# Welcome to your Lovable project
+# 🌾 Kaset Hub - แพลตฟอร์มข้อมูลการเกษตรไทย
 
-## Project info
+แพลตฟอร์มรวมข้อมูลการเกษตรครบวงจรสำหรับเกษตรกรไทย
 
-**URL**: https://lovable.dev/projects/28234d9e-5239-4c1b-9fd5-b759b25c46f7
+🚀 **Production:** https://kasethub.vercel.app
 
-## How can I edit this code?
+## ✨ Features
 
-There are several ways of editing your application.
+| Feature | Description |
+|---------|-------------|
+| 🌤️ **สภาพอากาศ** | พยากรณ์อากาศ 7 วัน ครบ 77 จังหวัด (Open-Meteo API) |
+| 💰 **ราคาผลผลิต** | ราคาพืชผล 8+ ชนิด อัปเดตรายเดือน |
+| 🗺️ **พื้นที่เพาะปลูก** | ข้อมูลพื้นที่ปลูก 13 พืช 77 จังหวัด 6 ภูมิภาค |
+| 🧴 **ผลิตภัณฑ์อารักขาพืช** | สินค้า ICP Ladda 233+ รายการ |
+| 🤖 **AI ลุงเกษม** | ผู้ช่วยตอบคำถามการเกษตร |
 
-**Use Lovable**
+## 🛠️ Tech Stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/28234d9e-5239-4c1b-9fd5-b759b25c46f7) and start prompting.
+- **Framework:** Vite + React 18
+- **Language:** TypeScript (strict)
+- **Styling:** Tailwind CSS + shadcn/ui
+- **State:** React Query + Zustand
+- **Testing:** Playwright (148 tests)
+- **Deployment:** Vercel
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🚀 Getting Started
 
-**Use your preferred IDE**
+```bash
+# Clone repository
+git clone https://github.com/uupaulx/kasethub.git
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+# Navigate to project
+cd kasethub
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+# Install dependencies
+npm install
 
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+เปิด http://localhost:8080 ในเบราว์เซอร์
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 📁 Project Structure
 
-**Use GitHub Codespaces**
+```
+src/
+├── components/     # UI Components
+├── pages/          # Page components
+│   ├── Index.tsx       # หน้าแรก Dashboard
+│   ├── Weather.tsx     # สภาพอากาศ
+│   ├── Prices.tsx      # ราคาผลผลิต
+│   ├── PlantingAreas.tsx  # พื้นที่เพาะปลูก
+│   ├── Products.tsx    # ผลิตภัณฑ์อารักขาพืช
+│   └── AiChat.tsx      # AI ลุงเกษม
+├── hooks/          # Custom hooks
+├── services/       # API services
+└── types/          # TypeScript types
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 🧪 Testing
 
-## What technologies are used for this project?
+```bash
+# Run all tests
+npm run test
 
-This project is built with:
+# Run with UI
+npx playwright test --ui
+```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 📦 Build & Deploy
 
-## How can I deploy this project?
+```bash
+# Build for production
+npm run build
 
-Simply open [Lovable](https://lovable.dev/projects/28234d9e-5239-4c1b-9fd5-b759b25c46f7) and click on Share -> Publish.
+# Deploy to Vercel
+npx vercel --prod
+```
 
-## Can I connect a custom domain to my Lovable project?
+## 📝 License
 
-Yes, you can!
+MIT License
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Built with ❤️ for Thai farmers
